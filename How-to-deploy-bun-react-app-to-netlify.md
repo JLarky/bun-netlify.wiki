@@ -1,0 +1,1 @@
+[was moved](https://github.com/JLarky/bun-netlify/wiki)
